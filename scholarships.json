@@ -1300,5 +1300,33 @@
     "minAge": 18,
     "maxAge": 35,
     "level": "Undergraduate"
+  },
+  {
+    "id": 194,
+    "name": "New Scholarships in Australia, Korea, Denmark and the Commonwealth",
+    "provider": "Verified Web Feed",
+    "category": "Scholarship",
+    "description": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Bachelors/Masters/PhD Degree. Study online with UK university part",
+    "amount": "See official portal",
+    "deadline": "2027-03-07",
+    "link": "https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth/",
+    "location": "Global",
+    "minAge": 18,
+    "maxAge": 35,
+    "level": "Postgraduate"
+  },
+  {
+    "id": 195,
+    "name": "Top 10+ Scholarships in Australia for International Students",
+    "provider": "Verified Web Feed",
+    "category": "Internship",
+    "description": "Do you want to study in Australia in 2027? Know more about the top 10+ scholarships in Australia for international students, from the Australian Government and Australian universities. Read more &#187; \nThe post",
+    "amount": "See official portal",
+    "deadline": "2027-03-07",
+    "link": "https://www.scholars4dev.com/australia-scholarships/",
+    "location": "Global",
+    "minAge": 18,
+    "maxAge": 35,
+    "level": "Postgraduate"
   }
 ]
