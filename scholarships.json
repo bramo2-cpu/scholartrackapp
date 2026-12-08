@@ -1328,5 +1328,33 @@
     "minAge": 18,
     "maxAge": 35,
     "level": "Postgraduate"
+  },
+  {
+    "id": 196,
+    "name": "Africa Scholarship Programme at Wageningen University",
+    "provider": "Verified Web Feed",
+    "category": "Scholarship",
+    "description": "2027-28 Africa Scholarship Programme awards are open to African students with a first-class Bachelor's degree. The full scholarships are towards a Master's degree at Wageningen University &#038; Research in the Netherlands. Complete Master'",
+    "amount": "See official portal",
+    "deadline": "2027-03-08",
+    "link": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university/",
+    "location": "Africa",
+    "minAge": 18,
+    "maxAge": 35,
+    "level": "Postgraduate"
+  },
+  {
+    "id": 197,
+    "name": "Anne van den Ban Fund Scholarships at Wageningen University",
+    "provider": "Verified Web Feed",
+    "category": "Scholarship",
+    "description": "2027-28 Anne van den Ban Fund scholarships are open to students from low- and lower-middle-income countries, mostly in Africa and Asia. The full scholarships are towards a Master's degree at Wageningen University &#038; Research in the Neth",
+    "amount": "See official portal",
+    "deadline": "2027-03-08",
+    "link": "https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university/",
+    "location": "Global",
+    "minAge": 18,
+    "maxAge": 35,
+    "level": "Postgraduate"
   }
 ]
